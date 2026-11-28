@@ -27,6 +27,40 @@ Saathi is a web-based maternal health companion designed to help expectant paren
 | AI integrations | Google Gemini, OpenRouter |
 | Image classification | Hugging Face inference |
 
+## Application showcase
+
+Screenshots from the application interface; these are not evidence of clinical validation or comprehensive functionality testing.
+
+### Pregnancy dashboard
+
+Pregnancy tracking, kick counter, contraction timer and symptom tracking.
+
+![Pregnancy dashboard](assets/Screenshot%202026-11-28%20232710.png)
+
+### Essential health tools
+
+Emergency information, AI assistant and appointment management.
+
+![Essential health tools](assets/Screenshot%202026-11-28%20232747.png)
+
+### Nutrition tracker
+
+AI-generated meal estimates and an experimental nutrition rating. The displayed Baby Growth Score is not a measure of fetal growth.
+
+![Nutrition tracker](assets/Screenshot%202026-11-28%20232828.png)
+
+### Partner hub
+
+Partner support tools, checklist and appointment management.
+
+![Partner hub](assets/Screenshot%202026-11-28%20232845.png)
+
+### Memory timeline
+
+Personal journaling and pregnancy milestones.
+
+![Memory timeline](assets/Screenshot%202026-11-28%20232902.png)
+
 ## Application architecture
 
 ![Current Saathi application architecture](assets/architecture.svg)
