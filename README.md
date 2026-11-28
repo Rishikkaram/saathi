@@ -1,5 +1,9 @@
 # Saathi — Pregnancy & Maternal Health Companion
 
+![Saathi project banner](assets/banner.svg)
+
+![React](https://img.shields.io/badge/React-Frontend-61DAFB) ![Supabase](https://img.shields.io/badge/Supabase-Database-3ECF8E) ![Vite](https://img.shields.io/badge/Vite-Build-646CFF) ![Status](https://img.shields.io/badge/Status-Educational%20prototype-b87592)
+
 Saathi is a web-based maternal health companion designed to help expectant parents organize pregnancy information, track daily wellbeing, and navigate pregnancy and early parenthood through a single interface.
 
 ## Features
@@ -22,6 +26,10 @@ Saathi is a web-based maternal health companion designed to help expectant paren
 | Authentication and database | Supabase, PostgreSQL |
 | AI integrations | Google Gemini, OpenRouter |
 | Image classification | Hugging Face inference |
+
+## Application architecture
+
+![Current Saathi application architecture](assets/architecture.svg)
 
 ## Getting started
 
